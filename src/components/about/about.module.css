@@ -1,0 +1,69 @@
+.couple {
+    border-radius: 1em;
+    overflow: hidden;
+    position: relative;
+}
+
+.couple img {
+    width: 100%;
+}
+
+.couple::after {
+    content: "Sobre o casal";
+    position: absolute;
+    inset: 1em;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.couple::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), transparent 30%);
+}
+
+.since {
+    margin-top: -5px;
+    width: 100%;
+    background: #332e2e;
+    padding: 1em;
+}
+
+.names {
+    font-weight: bold;
+    font-size: 1.5em;
+    margin-bottom: 0.2em;
+}
+
+.year {
+    font-weight: 200;
+    opacity: 0.8;
+}
+
+.timestamp {
+    width: 100%;
+    height: fit-content;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-row-gap: 1.5em;
+    margin: 2em 0;
+}
+
+.timestamp-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.timestamp-value {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.timestamp-item span:last-child {
+    font-weight: 200;
+    opacity: 0.8;
+}

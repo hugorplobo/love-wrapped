@@ -1,0 +1,103 @@
+.app {
+    background: #121212;
+    width: 100%;
+    height: 100dvh;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+}
+
+.top-bar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.close {
+    background-color: black;
+    font-weight: bold;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapped {
+    background-color: var(--accent);
+    border-radius: 1em;
+    padding: .5em .8em;
+    color: black;
+    font-weight: bold;
+}
+
+.screen {
+    height: 95%;
+    width: 100%;
+    max-width: 450px;
+    background: #181818;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    border-radius: 2em;
+    padding: 1em;
+}
+
+.title {
+    position: relative;
+    font-weight: bold;
+    font-size: 2.5em;
+    text-align: center;
+    animation: 2s ease-in-out none spawn;
+}
+
+.title span {
+    color: var(--accent);
+}
+
+.description {
+    position: relative;
+    font-size: 1em;
+    text-align: center;
+    opacity: 0.8;
+    width: 70%;
+    animation: 2s ease-in-out none spawn;
+}
+
+.show {
+    position: relative;
+    background: var(--accent);
+    border: none;
+    padding: 1em 3em;
+    border-radius: 2em;
+    color: black;
+    font-weight: bold;
+    font-size: 1.1em;
+    margin-top: 1em;
+    cursor: pointer;
+    transition: all 0.2s;
+    animation: 2s ease-in-out none spawn;
+}
+
+.show:hover {
+    opacity: 0.8;
+}
+
+@keyframes spawn {
+    from {
+        top: -30px;
+        opacity: 0;
+    }
+
+    to {
+        top: 0;
+        opacity: 1;
+    }
+}

@@ -1,0 +1,20 @@
+.app {
+    background: #121212;
+    width: 100%;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen {
+    height: 95%;
+    width: 100%;
+    max-width: 450px;
+    background: linear-gradient(to bottom, #958b82, #121212 800px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2em;
+    padding: 1.5em;
+}
